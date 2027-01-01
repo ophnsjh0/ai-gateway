@@ -1,0 +1,12 @@
+{
+  "name": "ai-gateway",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "openai": "7.82.1"
+  },
+  "devDependencies": {
+    "@playwright/mcp": "0.0.88",
+    "deno": "2.9.10"
+  }
+}

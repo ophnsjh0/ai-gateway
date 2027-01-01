@@ -1,0 +1,3 @@
+[mcp_servers.playwright]
+command = "npx"
+args = ["--offline", "--no-install", "@playwright/mcp", "--extension", "--profile-dir-name", "Profile 1", "--session-name", "ai_gateway"]
